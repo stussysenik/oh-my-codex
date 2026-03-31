@@ -1,5 +1,8 @@
 # oh-my-codex (OMX)
 
+![Demo](demo.gif)
+
+
 <p align="center">
   <img src="https://yeachan-heo.github.io/oh-my-codex-website/omx-character-nobg.png" alt="oh-my-codex character" width="280">
   <br>
